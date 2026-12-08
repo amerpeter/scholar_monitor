@@ -2,7 +2,7 @@ name: Monthly citation digest
 
 on:
   schedule:
-    - cron: "15 19 1 * *" # 1st of each month, 08:15 NZDT
+    - cron: "15 19 1 * *" # 1st of month, 19:15 UTC (2nd in NZ)
   workflow_dispatch:
 
 permissions:
@@ -12,37 +12,20 @@ permissions:
 jobs:
   digest:
     runs-on: ubuntu-latest
-
     steps:
       - uses: actions/checkout@v4
-
-      - name: Generate monthly digest
-        id: digest
+      - name: Generate monthly report
+        run: python scripts/digest.py > /tmp/digest.md
+      - name: Open report issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python scripts/digest.py > /tmp/digest.md
-
-          if [ -s /tmp/digest.md ]; then
-            echo "has_content=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "has_content=false" >> "$GITHUB_OUTPUT"
+          PERIOD=$(date -u -d 'last month' +%Y-%m)
+          TITLE="Monthly citations report - $PERIOD"
+          if gh issue list --state all --search "in:title $TITLE" --json title --jq '.[].title' | grep -Fxq "$TITLE"; then
+            echo "Issue already exists: $TITLE"
+            exit 0
           fi
+          gh label create digest --color "0E8A16" --description "Monthly citation digest" 2>/dev/null || true
+          gh issue create --title "$TITLE" --body-file /tmp/digest.md --label digest --assignee "${{ github.repository_owner }}"
 
-      - name: Ensure digest label exists
-        if: steps.digest.outputs.has_content == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh label create digest \
-            --color "0E8A16" \
-            --description "Monthly citation digest" \
-            2>/dev/null || true
-
-      - name: Open monthly report
-        if: steps.digest.outputs.has_content == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          TITLE="Monthly citations report - $(date -u +%Y-%m)"
-          gh issue create \
-            --title "$TITLE" \
-            --body-file /tmp/digest.md \
