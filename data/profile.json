@@ -1,15 +1,14 @@
 {
-  "scholar_id": "sK0B_08AAAAJ",
-  "name": "Gabriele Sarti",
-  "affiliation": "Co-founder & Technical Director, Parallax",
-  "email": "Verified email at parallx.ai",
-  "homepage": "http://gsarti.com/",
-  "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=sK0B_08AAAAJ&citpid=8",
+  "scholar_id": "iHVsz6kAAAAJ",
+  "name": "P R Amer",
+  "affiliation": "AbacusBio",
+  "email": "Verified email at abacusbio.co.nz",
+  "homepage": "http://www.abacusbio.com/people/peter-amer/",
+  "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=iHVsz6kAAAAJ&citpid=2",
   "labels": [
-    "natural language processing",
-    "interpretability",
-    "human-computer interaction",
-    "ai safety"
+    "Genetics",
+    "animal breeding",
+    "economics"
   ],
   "totals_history": [
     {
@@ -2063,15 +2062,47 @@
       "h_index_recent": 14,
       "i10_index": 22,
       "i10_index_recent": 21
+    },
+    {
+      "date": "2026-12-08",
+      "citations": 5505,
+      "citations_recent": 2696,
+      "h_index": 41,
+      "h_index_recent": 25,
+      "i10_index": 109,
+      "i10_index_recent": 75
     }
   ],
   "citations_per_year": {
-    "2020": 7,
-    "2021": 10,
-    "2022": 36,
-    "2023": 102,
-    "2024": 184,
-    "2025": 627,
-    "2026": 1389
+    "1997": 21,
+    "1998": 21,
+    "1999": 21,
+    "2000": 14,
+    "2001": 28,
+    "2002": 23,
+    "2003": 37,
+    "2004": 60,
+    "2005": 73,
+    "2006": 75,
+    "2007": 86,
+    "2008": 68,
+    "2009": 116,
+    "2010": 108,
+    "2011": 117,
+    "2012": 136,
+    "2013": 140,
+    "2014": 167,
+    "2015": 125,
+    "2016": 164,
+    "2017": 185,
+    "2018": 270,
+    "2019": 292,
+    "2020": 336,
+    "2021": 473,
+    "2022": 455,
+    "2023": 419,
+    "2024": 398,
+    "2025": 463,
+    "2026": 485
   }
 }

@@ -15,6 +15,18 @@
     "checked_at": "2026-12-04",
     "name": null
   },
+  "https://academic.oup.com/g3journal/article-abstract/16/5/jkag059/8566160": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://academic.oup.com/g3journal/article-abstract/16/5/jkag059/8566160"
+  },
+  "https://academic.oup.com/g3journal/article-abstract/16/7/jkag124/8675482": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://academic.oup.com/g3journal/article-abstract/16/7/jkag124/8675482"
+  },
   "https://aclanthology.org/2025.acl-demo.47/": {
     "checked_at": "2026-10-02",
     "name": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations)",
@@ -505,6 +517,36 @@
     "name": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
     "source": "https://aclanthology.org/2026.lrec-main.175/"
   },
+  "https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/csc2.70261": {
+    "checked_at": "2026-12-08",
+    "name": "Crop Science",
+    "source": "https://api.crossref.org/works/10.1002/csc2.70261"
+  },
+  "https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/tpg2.70223": {
+    "checked_at": "2026-12-08",
+    "name": "The Plant Genome",
+    "source": "https://api.crossref.org/works/10.1002/tpg2.70223"
+  },
+  "https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/tpg2.70298": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://api.crossref.org/works/10.1002/tpg2.70298"
+  },
+  "https://acsess.onlinelibrary.wiley.com/doi/abs/10.1002/tpg2.70350": {
+    "checked_at": "2026-12-08",
+    "name": "The Plant Genome",
+    "source": "https://api.crossref.org/works/10.1002/tpg2.70350"
+  },
+  "https://ageconsearch.umn.edu/record/404780/": {
+    "checked_at": "2026-12-08",
+    "name": null,
+    "source": "https://ageconsearch.umn.edu/record/404780/"
+  },
+  "https://agricatalogues.in/pdfs/ModernCornBreedingSteeringEvolutionthroughIntegratedGeneticandPredictiveApproaches.pdf": {
+    "checked_at": "2026-12-08",
+    "name": null
+  },
   "https://ai-level.platformai.org/pdf/Unified_Intelligence_Theory_and_AI_Level_v2_4.pdf": {
     "checked_at": "2026-12-04",
     "name": null
@@ -653,6 +695,14 @@
     "name": "arXiv",
     "source": "https://arxiv.org/abs/2610.02116"
   },
+  "https://assets-eu.researchsquare.com/files/rs-9584886/v1_covered_1125d1b4-10f8-4eae-910b-57a1587fc32f.pdf": {
+    "checked_at": "2026-12-08",
+    "name": null
+  },
+  "https://assets-eu.researchsquare.com/files/rs-9793436/v1_covered_2c98b187-c43c-49f2-a6fd-9937352ef755.pdf": {
+    "checked_at": "2026-12-08",
+    "name": null
+  },
   "https://basaltlabs.org/Monolith-1.0-2606.pdf": {
     "checked_at": "2026-12-04",
     "name": null
@@ -681,6 +731,10 @@
   },
   "https://books.google.com/books?hl=en&lr=&id=40f4EQAAQBAJ&oi=fnd&pg=PT6&ots=MzcU-nhQuq&sig=Qog2XV9m30Zjc5ba5xLyEHOe56g": {
     "checked_at": "2026-12-04",
+    "name": null
+  },
+  "https://books.google.com/books?hl=en&lr=&id=62_6EQAAQBAJ&oi=fnd&pg=PA218&ots=nFqzWFJTbh&sig=hhPkS8pi3xlxBeJTo81eD21NmE8": {
+    "checked_at": "2026-12-08",
     "name": null
   },
   "https://books.google.com/books?hl=en&lr=&id=8erHEQAAQBAJ&oi=fnd&pg=PA3&ots=bGJseJvQaB&sig=FBnXYlusBVmxiKDsbVU0ORN79To": {
@@ -719,6 +773,11 @@
     "checked_at": "2026-12-07",
     "name": null
   },
+  "https://corescholar.libraries.wright.edu/jbm/vol13/iss3/20/": {
+    "checked_at": "2026-12-08",
+    "name": null,
+    "source": "https://corescholar.libraries.wright.edu/jbm/vol13/iss3/20/"
+  },
   "https://cruxevals.com/open-world-evaluations.pdf": {
     "checked_at": "2026-12-04",
     "name": null
@@ -737,6 +796,11 @@
     "checked_at": "2026-12-04",
     "name": null,
     "source": "https://depositonce.tu-berlin.de/bitstreams/55361f93-61f4-4acc-bf2a-1d29b941ee5a/download"
+  },
+  "https://digitalcommons.unl.edu/dissunl/455/": {
+    "checked_at": "2026-12-08",
+    "name": null,
+    "source": "https://digitalcommons.unl.edu/dissunl/455/"
   },
   "https://dione.lib.unipi.gr/xmlui/handle/unipi/19494": {
     "checked_at": "2026-12-04",
@@ -959,6 +1023,17 @@
     "checked_at": "2026-12-04",
     "name": null
   },
+  "https://era.ed.ac.uk/items/814530d5-794c-4eda-9e07-2f34f36c29ca": {
+    "checked_at": "2026-12-08",
+    "name": null,
+    "source": "https://era.ed.ac.uk/items/814530d5-794c-4eda-9e07-2f34f36c29ca"
+  },
+  "https://espace.library.uq.edu.au/view/UQ:3c002de": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://espace.library.uq.edu.au/view/UQ:3c002de"
+  },
   "https://gamowlabs.com/assets/labbench-preprint.pdf": {
     "checked_at": "2026-12-04",
     "name": null
@@ -979,8 +1054,8 @@
     "source": "https://hal.sorbonne-universite.fr/hal-05748313/"
   },
   "https://heisenpub.com/index.php/ACSBSS/article/view/2026-08-04": {
-    "checked_at": "2026-12-01",
-    "name": null,
+    "checked_at": "2026-12-08",
+    "name": "Advances in Computational Social Behavior and Simulation Studies",
     "source": "https://heisenpub.com/index.php/ACSBSS/article/view/2026-08-04"
   },
   "https://huggingface.co/datasets/sarathkavuru/anthroly-research/resolve/main/papers/contamination-resistant-agent-benchmarks/main.pdf": {
@@ -1240,10 +1315,20 @@
     "name": "Neural Computing and Applications",
     "source": "https://api.crossref.org/works/10.1007/s00521-025-11666-9"
   },
+  "https://link.springer.com/article/10.1007/s10142-026-02037-1": {
+    "checked_at": "2026-12-08",
+    "name": "Functional &amp; Integrative Genomics",
+    "source": "https://api.crossref.org/works/10.1007/s10142-026-02037-1"
+  },
   "https://link.springer.com/article/10.1007/s10579-025-09826-3": {
     "checked_at": "2026-10-02",
     "name": "Language Resources and Evaluation",
     "source": "https://api.crossref.org/works/10.1007/s10579-025-09826-3"
+  },
+  "https://link.springer.com/article/10.1007/s10722-026-02993-4": {
+    "checked_at": "2026-12-08",
+    "name": "Genetic Resources and Crop Evolution",
+    "source": "https://api.crossref.org/works/10.1007/s10722-026-02993-4"
   },
   "https://link.springer.com/article/10.1007/s11432-025-4676-4": {
     "checked_at": "2026-10-02",
@@ -1254,6 +1339,26 @@
     "checked_at": "2026-10-02",
     "name": "Datenschutz und Datensicherheit - DuD",
     "source": "https://api.crossref.org/works/10.1007/s11623-025-2081-8"
+  },
+  "https://link.springer.com/article/10.1007/s11676-026-02117-9": {
+    "checked_at": "2026-12-08",
+    "name": "Journal of Forestry Research",
+    "source": "https://api.crossref.org/works/10.1007/s11676-026-02117-9"
+  },
+  "https://link.springer.com/article/10.1007/s12298-026-01713-7": {
+    "checked_at": "2026-12-08",
+    "name": "Physiology and Molecular Biology of Plants",
+    "source": "https://api.crossref.org/works/10.1007/s12298-026-01713-7"
+  },
+  "https://link.springer.com/article/10.1007/s42976-026-00898-7": {
+    "checked_at": "2026-12-08",
+    "name": "Cereal Research Communications",
+    "source": "https://api.crossref.org/works/10.1007/s42976-026-00898-7"
+  },
+  "https://link.springer.com/article/10.1007/s42976-026-00911-z": {
+    "checked_at": "2026-12-08",
+    "name": "Cereal Research Communications",
+    "source": "https://api.crossref.org/works/10.1007/s42976-026-00911-z"
   },
   "https://link.springer.com/book/10.1007/978-981-95-4929-0": {
     "checked_at": "2026-12-04",
@@ -1269,6 +1374,16 @@
     "checked_at": "2026-10-02",
     "name": "Lecture Notes in Computer Science",
     "source": "https://api.crossref.org/works/10.1007/978-981-92-0378-9_29"
+  },
+  "https://link.springer.com/chapter/10.1007/978-981-92-1211-8_13": {
+    "checked_at": "2026-12-08",
+    "name": "Crop Breeding for Rainfed Agricultural Systems",
+    "source": "https://api.crossref.org/works/10.1007/978-981-92-1211-8_13"
+  },
+  "https://link.springer.com/chapter/10.1007/978-981-95-2754-0_2": {
+    "checked_at": "2026-12-08",
+    "name": "Sustainability Sciences in Asia and Africa",
+    "source": "https://api.crossref.org/works/10.1007/978-981-95-2754-0_2"
   },
   "https://link.springer.com/chapter/10.1007/978-981-95-4798-2_1": {
     "checked_at": "2026-10-02",
@@ -1301,6 +1416,10 @@
     "error": "HTTPError",
     "name": null,
     "source": "https://mediatum.ub.tum.de/1783572"
+  },
+  "https://mediatum.ub.tum.de/doc/1835210/dpfugugtsh3jjpc7xe3qz84ir.C%C3%A9line%20Marquet.pdf": {
+    "checked_at": "2026-12-08",
+    "name": null
   },
   "https://ojs.aaai.org/index.php/AAAI/article/view/40347": {
     "checked_at": "2026-11-06",
@@ -1337,6 +1456,11 @@
     "name": "Proceedings of the Canadian Engineering Education Association (CEEA)",
     "source": "https://ojs.library.queensu.ca/index.php/PCEEA/article/view/21493"
   },
+  "https://onlinelibrary.wiley.com/doi/abs/10.1002/leg3.70121": {
+    "checked_at": "2026-12-08",
+    "name": "Legume Science",
+    "source": "https://api.crossref.org/works/10.1002/leg3.70121"
+  },
   "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Think_360deg_Beyond_Depth_Evaluating_the_Width-centric_Reasoning_Capability_of_CVPR_2026_paper.html": {
     "checked_at": "2026-10-02",
     "name": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
@@ -1368,7 +1492,7 @@
     "name": null
   },
   "https://openreview.net/forum?id=20lTANRDAz": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "name": null
   },
   "https://openreview.net/forum?id=3x89U8nvoE": {
@@ -1460,7 +1584,7 @@
     "name": null
   },
   "https://openreview.net/forum?id=mYzIBNy0LN": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "name": null
   },
   "https://openreview.net/forum?id=nDHs6Q4a9b": {
@@ -1663,6 +1787,11 @@
     "name": null,
     "source": "https://publishup.uni-potsdam.de/frontdoor/index/index/docId/68510"
   },
+  "https://publishup.uni-potsdam.de/frontdoor/index/index/docId/70785": {
+    "checked_at": "2026-12-08",
+    "name": null,
+    "source": "https://publishup.uni-potsdam.de/frontdoor/index/index/docId/70785"
+  },
   "https://publishup.uni-potsdam.de/frontdoor/index/index/docId/70991": {
     "checked_at": "2026-12-04",
     "name": null,
@@ -1674,11 +1803,11 @@
     "source": "https://api.crossref.org/works/10.1021/acs.jcim.6c00677"
   },
   "https://pys8vc40ox3z7qxp.public.blob.vercel-storage.com/files/3903839bf1aa4674-95ee-4054-87da-14f41117bd52-Sisyphus-in-the-loop_-What-Makes-an-LLM-Persist_.pdf": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "name": null
   },
   "https://pys8vc40ox3z7qxp.public.blob.vercel-storage.com/submissions/ai-collusion-research-sprint-2026-10-23-to-2026-10-25/paper-lF7wTCzq4YUCf2OcdIrtrIdUSdUuSa.pdf": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "name": null
   },
   "https://rave.ohiolink.edu/etdc/view?acc_num=osu1773715796512155": {
@@ -1738,7 +1867,7 @@
     "source": "https://search.proquest.com/openview/1609e728e6a8c2e860a486855b778a2e/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
   "https://search.proquest.com/openview/2e140c550a7e91b600709bafc9cb37a1/1?pq-origsite=gscholar&cbl=18750&diss=y": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "name": null,
     "source": "https://search.proquest.com/openview/2e140c550a7e91b600709bafc9cb37a1/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
@@ -1761,6 +1890,11 @@
     "checked_at": "2026-12-04",
     "name": null,
     "source": "https://search.proquest.com/openview/52cba0d50810cc9e5c2e346c83dc5070/1?pq-origsite=gscholar&cbl=18750&diss=y"
+  },
+  "https://search.proquest.com/openview/6d95e89927c9c2fdb754abd3c25b3fc0/1?pq-origsite=gscholar&cbl=18750&diss=y": {
+    "checked_at": "2026-12-08",
+    "name": null,
+    "source": "https://search.proquest.com/openview/6d95e89927c9c2fdb754abd3c25b3fc0/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
   "https://search.proquest.com/openview/704a1b44c93e718238f1ec313753c26f/1?pq-origsite=gscholar&cbl=18750&diss=y": {
     "checked_at": "2026-12-04",
@@ -1906,6 +2040,38 @@
     "name": "Computational Communication Research",
     "source": "https://api.crossref.org/works/10.5117/CCR2026.2.1.ZHOU"
   },
+  "https://www.biorxiv.org/content/10.64898/2026.11.23.768689.abstract": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://api.crossref.org/works/10.64898/2026.11.23.768689.abstract"
+  },
+  "https://www.cabidigitallibrary.org/doi/abs/10.1079/9781800628649.0010": {
+    "checked_at": "2026-12-08",
+    "name": "CABI Biotechnology Series",
+    "source": "https://api.crossref.org/works/10.1079/9781800628649.0010"
+  },
+  "https://www.cabidigitallibrary.org/doi/abs/10.1079/9781836991328.0005": {
+    "checked_at": "2026-12-08",
+    "name": "Plant Genomic Prediction",
+    "source": "https://api.crossref.org/works/10.1079/9781836991328.0005"
+  },
+  "https://www.cabidigitallibrary.org/doi/abs/10.1079/9781836991328.0009": {
+    "checked_at": "2026-12-08",
+    "name": "Plant Genomic Prediction",
+    "source": "https://api.crossref.org/works/10.1079/9781836991328.0009"
+  },
+  "https://www.cabidigitallibrary.org/doi/abs/10.1079/9781836991328.0019": {
+    "checked_at": "2026-12-08",
+    "name": "Plant Genomic Prediction",
+    "source": "https://api.crossref.org/works/10.1079/9781836991328.0019"
+  },
+  "https://www.cabidigitallibrary.org/doi/full/10.5555/20260455212": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://api.crossref.org/works/10.5555/20260455212"
+  },
   "https://www.cambridge.org/core/journals/natural-language-processing/article/evaluating-explainable-ai-attribution-methods-in-neural-machine-translation-via-attentionguided-knowledge-distillation/7CFB0D94E7DA46C0FA832E2AAF1BF170": {
     "checked_at": "2026-12-04",
     "name": null,
@@ -1915,6 +2081,18 @@
     "checked_at": "2026-12-04",
     "name": null,
     "source": "https://www.cambridge.org/engage/coe/article-details/6ae4bb82c2bb8c79f4939773"
+  },
+  "https://www.cell.com/plant-communications/fulltext/S2590-3462(26)00129-X": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://www.cell.com/plant-communications/fulltext/S2590-3462(26)00129-X"
+  },
+  "https://www.cell.com/trends/plant-science/abstract/S1360-1385(26)00336-5": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://www.cell.com/trends/plant-science/abstract/S1360-1385(26)00336-5"
   },
   "https://www.comdem.org/index.php/comdem/article/view/19061": {
     "checked_at": "2026-11-17",
@@ -1931,7 +2109,7 @@
     "source": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:2059679"
   },
   "https://www.diva-portal.org/smash/record.jsf?pid=diva2:2115427": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "name": null,
     "source": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:2115427"
   },
@@ -1940,16 +2118,34 @@
     "name": null
   },
   "https://www.emerald.com/ftinr/article-abstract/20/5/381/1405849": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.emerald.com/ftinr/article-abstract/20/5/381/1405849"
+  },
+  "https://www.frontiersin.org/journals/animal-science/articles/10.3389/fanim.2026.1896800/full": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://api.crossref.org/works/10.3389/fanim.2026.1896800/full"
   },
   "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1730614/full": {
     "checked_at": "2026-12-04",
     "error": "HTTPError",
     "name": null,
     "source": "https://api.crossref.org/works/10.3389/frai.2025.1730614/full"
+  },
+  "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1920481/full": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://api.crossref.org/works/10.3389/fpls.2026.1920481/full"
+  },
+  "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1922614/full": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://api.crossref.org/works/10.3389/fpls.2026.1922614/full"
   },
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1900073/full": {
     "checked_at": "2026-12-05",
@@ -1960,6 +2156,11 @@
   "https://www.gw.uni-jena.de/phifakmedia/200046/book-of-abstracts.pdf#page=15": {
     "checked_at": "2026-12-06",
     "name": null
+  },
+  "https://www.iastatedigitalpress.com/wcgalp/article/id/24554/": {
+    "checked_at": "2026-12-08",
+    "name": "World Congress on Genetics Applied to Livestock Production Digital Archive",
+    "source": "https://www.iastatedigitalpress.com/wcgalp/article/id/24554/"
   },
   "https://www.igi-global.com/chapter/explainable-ai-xai-for-classical-ml-and-llms/409349": {
     "checked_at": "2026-12-04",
@@ -1972,6 +2173,11 @@
     "error": "HTTPError",
     "name": null,
     "source": "https://www.igi-global.com/chapter/potential-curriculum-models-for-intentionally-incorporating-generative-ai-in-higher-education/392157"
+  },
+  "https://www.intechopen.com/online-first/1242602": {
+    "checked_at": "2026-12-08",
+    "name": null,
+    "source": "https://www.intechopen.com/online-first/1242602"
   },
   "https://www.intechopen.com/online-first/1261859": {
     "checked_at": "2026-12-05",
@@ -2021,6 +2227,11 @@
     "error": "HTTPError",
     "name": null,
     "source": "https://www.mdpi.com/2504-4990/8/6/141"
+  },
+  "https://www.nature.com/articles/s41467-026-73097-x": {
+    "checked_at": "2026-12-08",
+    "name": "Nature Communications",
+    "source": "https://www.nature.com/articles/s41467-026-73097-x"
   },
   "https://www.nature.com/articles/s41562-026-02590-6": {
     "checked_at": "2026-10-31",
@@ -2098,13 +2309,13 @@
     "source": "https://www.preprints.org/manuscript/202610.0435"
   },
   "https://www.preprints.org/manuscript/202610.0519": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202610.0519"
   },
   "https://www.preprints.org/manuscript/202610.0808": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-08",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202610.0808"
@@ -2175,6 +2386,10 @@
     "checked_at": "2026-12-04",
     "name": null
   },
+  "https://www.researchgate.net/profile/Biju-Sidharthan/publication/418623092_Precision_Plant_Breeding/links/6b0eba4e93f9f535eabd9900/Precision-Plant-Breeding.pdf": {
+    "checked_at": "2026-12-08",
+    "name": null
+  },
   "https://www.researchgate.net/profile/Ian-Rios-Sialer/publication/398063325_Category-Theoretic_Wanderings_into_Interpretability_Unruly_Abstractions/links/69292542f4878b75fc7a1ec6/Category-Theoretic-Wanderings-into-Interpretability-Unruly-Abstractions.pdf": {
     "checked_at": "2026-12-04",
     "name": null
@@ -2223,6 +2438,12 @@
     "name": "Science",
     "source": "https://api.crossref.org/works/10.1126/science.aee3176"
   },
+  "https://www.sciencedirect.com/science/article/pii/S002203022600336X": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://www.sciencedirect.com/science/article/pii/S002203022600336X"
+  },
   "https://www.sciencedirect.com/science/article/pii/S1077314225003418": {
     "checked_at": "2026-12-04",
     "error": "HTTPError",
@@ -2241,11 +2462,23 @@
     "name": null,
     "source": "https://www.sciencedirect.com/science/article/pii/S1532046426001139"
   },
+  "https://www.sciencedirect.com/science/article/pii/S2214662826000551": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://www.sciencedirect.com/science/article/pii/S2214662826000551"
+  },
   "https://www.sciencedirect.com/science/article/pii/S2352220826000830": {
     "checked_at": "2026-12-06",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.sciencedirect.com/science/article/pii/S2352220826000830"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S2451943X26001328": {
+    "checked_at": "2026-12-08",
+    "error": "HTTPError",
+    "name": null,
+    "source": "https://www.sciencedirect.com/science/article/pii/S2451943X26001328"
   },
   "https://www.sciencedirect.com/science/article/pii/S2468696426000030": {
     "checked_at": "2026-12-04",
@@ -2269,6 +2502,31 @@
     "checked_at": "2026-10-02",
     "name": "IEEE/CAA Journal of Automatica Sinica",
     "source": "https://api.crossref.org/works/10.1109/JAS.2026.126209"
+  },
+  "https://www.sciengine.com/doi/10.1360/CSB-2026-0319": {
+    "checked_at": "2026-12-08",
+    "name": "Chinese Science Bulletin",
+    "source": "https://api.crossref.org/works/10.1360/CSB-2026-0319"
+  },
+  "https://www.sciengine.com/doi/10.3724/SP.J.1006.2026.54149": {
+    "checked_at": "2026-12-08",
+    "name": "Acta Agronomica Sinica",
+    "source": "https://api.crossref.org/works/10.3724/SP.J.1006.2026.54149"
+  },
+  "https://www.sciengine.com/doi/10.3724/SP.J.1006.2026.63006": {
+    "checked_at": "2026-12-08",
+    "name": "Acta Agronomica Sinica",
+    "source": "https://api.crossref.org/works/10.3724/SP.J.1006.2026.63006"
+  },
+  "https://www.sciengine.com/doi/10.3724/SP.J.1006.2026.63022": {
+    "checked_at": "2026-12-08",
+    "name": "Acta Agronomica Sinica",
+    "source": "https://api.crossref.org/works/10.3724/SP.J.1006.2026.63022"
+  },
+  "https://www.tandfonline.com/doi/abs/10.1080/00439339.2026.2752879": {
+    "checked_at": "2026-12-08",
+    "name": "World's Poultry Science Journal",
+    "source": "https://api.crossref.org/works/10.1080/00439339.2026.2752879"
   },
   "https://www.tandfonline.com/doi/full/10.1080/27660400.2026.2745582": {
     "checked_at": "2026-11-02",
