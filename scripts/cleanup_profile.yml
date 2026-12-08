@@ -1,0 +1,49 @@
+name: Audit and clean inherited Scholar data
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Preview first. Apply only after reviewing the log.'
+        required: true
+        type: choice
+        default: preview
+        options:
+          - preview
+          - apply
+
+permissions:
+  contents: write
+
+concurrency:
+  group: citation-data-maintenance
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install scraper dependencies
+        run: pip install -r scripts/requirements.txt
+      - name: Compare against live Scholar author profile
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python scripts/cleanup_profile.py
+      - name: Apply verified cleanup
+        if: inputs.mode == 'apply'
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python scripts/cleanup_profile.py --apply
+      - name: Commit cleaned data
+        if: inputs.mode == 'apply'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/papers.json data/citations.jsonl
+          if git diff --cached --quiet; then
+            echo 'No changes to commit.'
+          else
+            git commit -m 'Remove inherited Scholar papers and citation records'
+            git push
+          fi
